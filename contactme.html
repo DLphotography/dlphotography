@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>HTML + CSS</title>
+    <link rel="stylesheet" href="styles.css" />
+  <head>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <style>
+
+    
+      .navbar {
+        overflow: hidden;
+        background-color: #333;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      .navbar a {
+        float: left;
+        font-size: 16px;
+        color: white;
+        text-align: center;
+        padding: 14px 16px;
+        text-decoration: none;
+      }
+
+      .dropdown {
+        float: left;
+        overflow: hidden;
+      }
+
+      .dropdown .dropbtn {
+        cursor: pointer;
+        font-size: 16px;
+        border: none;
+        outline: none;
+        color: white;
+        padding: 14px 16px;
+        background-color: inherit;
+        font-family: inherit;
+        margin: 0;
+      }
+
+      .navbar a:hover,
+      .dropdown:hover .dropbtn,
+      .dropbtn:focus {
+        background-color: red;
+      }
+
+      .dropdown-content {
+        display: none;
+        position: absolute;
+        background-color: #f9f9f9;
+        min-width: 160px;
+        box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+        z-index: 1;
+      }
+
+      .dropdown-content a {
+        float: none;
+        color: black;
+        padding: 12px 16px;
+        text-decoration: none;
+        display: block;
+        text-align: left;
+      }
+
+      .dropdown-content a:hover {
+        background-color: #ddd;
+      }
+
+      .show {
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="Q&A.html">Q&A</a></li>
+        <li><a href="contactme.html">Contact</a></li>
+        <li><a href="portfolio.html">My Portfolio</a></li>
+      </ul>
+    </nav>
+ 
+
+    <script>
+      /* When the user clicks on the button, 
+toggle between hiding and showing the dropdown content */
+      function myFunction() {
+        document.getElementById("myDropdown").classList.toggle("show");
+      }
+
+      // Close the dropdown if the user clicks outside of it
+      window.onclick = function (e) {
+        if (!e.target.matches(".dropbtn")) {
+          var myDropdown = document.getElementById("myDropdown");
+          if (myDropdown.classList.contains("show")) {
+            myDropdown.classList.remove("show");
+          }
+        }
+      };
+    </script>
+  </body>
+  
+  <hr />
+  <center><h1 class="Poppins">Get in touch.</h1></center>
+  <hr />
+  <h2>
+    <center>My Tiktok.</center>
+  </h2>
+
+  <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@darraghlphotography1" data-unique-id="darraghlphotography1" data-embed-type="creator" style="max-width: 780px; min-width: 288px;" > <section> <a target="_blank" href="https://www.tiktok.com/@darraghlphotography1?refer=creator_embed">@darraghlphotography1</a> </section> </blockquote> <script async src="https://www.tiktok.com/embed.js"></script>
+  <hr />
+  <h3>
+    <center>My snapchat.</center>
+  </h3>
+  <center><blockquote class="snapchat-embed" data-snapchat-embed-width="416" data-snapchat-embed-height="692" data-snapchat-embed-url="https://www.snapchat.com/@darraghlynch6_8/embed" data-snapchat-embed-style="border-radius: 40px;" data-snapchat-embed-title="Darragh Lynch❤️📸" style="background:#C4C4C4; border:0; border-radius:40px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:416px; min-width:326px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px); display: flex; flex-direction: column; position: relative; height:650px;"> <div style="display: flex; flex-direction: row; align-items: center;">  <a title="Darragh Lynch❤️📸" href="https://www.snapchat.com/@darraghlynch6_8" style="background-color: #F4F4F4; border-radius: 50%; flex-grow: 0; height: 40px; width: 40px; margin:16px; cursor: pointer"></a>  <div style="display: flex; flex-direction: column; flex-grow: 1; justify-content: center;"></div> </div> <div style="flex: 1;"></div> <div style="display: flex; flex-direction: row; align-items: center; border-end-end-radius: 40px; border-end-start-radius: 40px;">  <a title="Darragh Lynch❤️📸" href="https://www.snapchat.com/@darraghlynch6_8" style="background-color: yellow; width:100%; padding: 10px 20px; border: none; border-radius: inherit; cursor: pointer; text-align: center; display: flex;flex-direction: row;justify-content: center; text-decoration: none; color: black;">  View more on Snapchat  </a> </div></blockquote><script async src="https://www.snapchat.com/embed.js"></script></center>
+  <hr />
+  <footer style="background-color: #fff; padding: 15px 0;">
+    <div class="container" style="text-align: center;">
+      <p style="font-size: 11px; color: #000; margin: 0;">
+        © 2026 all rights reserved to Darragh L. 
+    
+    </div>
+  </footer>
+  <hr />
+
+  <div class="social-row">
+    <!-- TikTok -->
+    <a href="https://www.tiktok.com/@darraghlphotography1?is_from_webapp=1&sender_device=pc" target="_blank" class="social-icon">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Ionicons_logo-tiktok.svg/960px-Ionicons_logo-tiktok.svg.png?20230423144016" 
+           alt="TikTok" class="social-logo">
+    </a>
+  
+    <!-- Snapchat -->
+    <a href="https://www.snapchat.com/add/Darraghlynch6_8" target="_blank" class="social-icon">
+      <img src="https://upload.wikimedia.org/wikipedia/en/thumb/c/c4/Snapchat_logo.svg/1024px-Snapchat_logo.svg.png" 
+           alt="Snapchat" class="social-logo">
+    </a>
+  </div>
+  </html>

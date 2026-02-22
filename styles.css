@@ -1,0 +1,253 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  background-color: #333;
+  padding: 10px 20px;
+}
+
+.logo {
+  height: 40px; /* adjust size */
+  margin-right: 20px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+}
+
+.poppins {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700; /* optional bold */
+}
+
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 columns */
+  gap: 10px; /* spacing between images */
+  max-width: 600px; /* optional container width */
+  margin: auto;
+}
+
+.image-grid img {
+  width: 100%; /* fill column */
+  display: block;
+  border-radius: 5px; /* optional styling */
+}
+
+.ig-icon {
+  display: inline-block;
+  width: 48px;
+  height: 48px;
+  transition: transform 0.3s, opacity 0.3s;
+}
+
+.tiktok-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.tt-icon:hover {
+  transform: scale(1.2);
+  opacity: 0.85;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f4f6f8;
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+
+#contact-form {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 30px;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+#contact-form h2 {
+  text-align: center;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Side-by-side row */
+.form-row {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* Form group with floating labels */
+.form-group {
+  position: relative;
+  flex: 1;
+  min-width: 200px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 14px 14px 14px 12px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  outline: none;
+  font-size: 14px;
+  transition: border-color 0.3s;
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.form-group label {
+  position: absolute;
+  left: 12px;
+  top: 14px;
+  background: #fff;
+  padding: 0 4px;
+  color: #999;
+  font-size: 14px;
+  pointer-events: none;
+  transition: 0.3s;
+}
+
+/* Floating effect */
+.form-group input:focus + label,
+.form-group input:not(:placeholder-shown) + label,
+.form-group textarea:focus + label,
+.form-group textarea:not(:placeholder-shown) + label {
+  top: -10px;
+  left: 8px;
+  font-size: 12px;
+  color: #333;
+}
+
+/* Input focus border */
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #333;
+}
+
+/* Submit button */
+button {
+  padding: 15px;
+  background-color: #333;
+  color: #fff;
+  font-size: 16px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #555;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #f5f5f5;
+  color: #222;
+}
+
+header {
+  text-align: center;
+  padding: 50px 20px 20px;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+  padding: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.gallery img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+  padding-left: 10px;
+  background: #f5f5f5;
+  border-left: 3px solid #333;
+  margin-bottom: 5px;
+}
+
+.question {
+  width: 100%;
+  text-align: left;
+  padding: 10px;
+  background: #333;
+  color: white;
+  border: none;
+  cursor: pointer;
+  margin-bottom: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.arrow {
+  transition: transform 0.3s ease;
+}
+
+/* Rotate arrow when active */
+.question.active .arrow {
+  transform: rotate(180deg);
+}
+
+.social-row {
+  display: flex;
+  justify-content: center; /* centers the icons horizontally */
+  gap: 20px; /* space between the icons */
+  margin-top: 10px;
+}
+
+.social-logo {
+  width: 50px; /* adjust size to match your design */
+  height: auto;
+  transition: transform 0.2s;
+}
+
+.social-logo:hover {
+  transform: scale(1.1); /* small hover animation */
+}

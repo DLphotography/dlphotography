@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>HTML + CSS</title>
+    <link rel="stylesheet" href="styles.css" />
+  <head>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <style>
+
+    
+      .navbar {
+        overflow: hidden;
+        background-color: #333;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      .navbar a {
+        float: left;
+        font-size: 16px;
+        color: white;
+        text-align: center;
+        padding: 14px 16px;
+        text-decoration: none;
+      }
+
+      .dropdown {
+        float: left;
+        overflow: hidden;
+      }
+
+      .dropdown .dropbtn {
+        cursor: pointer;
+        font-size: 16px;
+        border: none;
+        outline: none;
+        color: white;
+        padding: 14px 16px;
+        background-color: inherit;
+        font-family: inherit;
+        margin: 0;
+      }
+
+      .navbar a:hover,
+      .dropdown:hover .dropbtn,
+      .dropbtn:focus {
+        background-color: red;
+      }
+
+      .dropdown-content {
+        display: none;
+        position: absolute;
+        background-color: #f9f9f9;
+        min-width: 160px;
+        box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+        z-index: 1;
+      }
+
+      .dropdown-content a {
+        float: none;
+        color: black;
+        padding: 12px 16px;
+        text-decoration: none;
+        display: block;
+        text-align: left;
+      }
+
+      .dropdown-content a:hover {
+        background-color: #ddd;
+      }
+
+      .show {
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="Q&A.html">Q&A</a></li>
+        <li><a href="contactme.html">Contact</a></li>
+        <li><a href="portfolio.html">My Portfolio</a></li>
+      </ul>
+    </nav>
+ 
+
+    <script>
+      /* When the user clicks on the button, 
+toggle between hiding and showing the dropdown content */
+      function myFunction() {
+        document.getElementById("myDropdown").classList.toggle("show");
+      }
+
+      // Close the dropdown if the user clicks outside of it
+      window.onclick = function (e) {
+        if (!e.target.matches(".dropbtn")) {
+          var myDropdown = document.getElementById("myDropdown");
+          if (myDropdown.classList.contains("show")) {
+            myDropdown.classList.remove("show");
+          }
+        }
+      };
+    </script>
+  </body>
+  
+  <hr />
+  <center><h1 class="Poppins">Question & Answers</h1></center>
+  <hr />
+  <h2>
+    <center>Q&A</center>
+  </h2>
+  <div class="qa">
+    <button class="question">
+      What camera do you use?
+      <span class="arrow">▼</span>
+    </button>
+    <div class="answer">
+      <p>I use a Canon EOS 650D with a 55-250mm lens for sports photography.</p>
+    </div>
+  
+    <button class="question">
+      How do I book?
+      <span class="arrow">▼</span>
+    </button>
+    <div class="answer">
+      <p>You can either contact me on TikTok by clicking the logo at the bottom of every page, or add me on Snapchat: Darraghlynch6_8</p>
+      <h5>Please do be aware bookings are not promised.</h5>
+    </div>
+  
+    <button class="question">
+      How much do you charge per match?
+      <span class="arrow">▼</span>
+    </button>
+    <div class="answer">
+      <p>I charge a small amount of just €5 per match.</p>
+    </div>
+  </div>
+
+  <button class="question">
+    Where are you located?
+    <span class="arrow">▼</span>
+  </button>
+  <div class="answer">
+    <p>I am located in <strong>Dublin, mostly around D15 or D11.</strong></p>
+  </div>
+
+  <hr />
+  <h3>
+    <center>Equipment I use.</center>
+  </h3>
+  <div class="image-grid">
+    <img src="canon650d-removebg-preview.png" alt="Image 1">
+    <img src="55-250mm.png" alt="Image 2">
+  </div>
+  <hr />
+  <footer style="background-color: #fff; padding: 15px 0;">
+    <div class="container" style="text-align: center;">
+      <p style="font-size: 11px; color: #000; margin: 0;">
+        © 2026 all rights reserved to Darragh L. 
+    
+    </div>
+  </footer>
+  <hr />
+
+
+  <script src="script.js"></script>
+
+  <div class="social-row">
+    <!-- TikTok -->
+    <a href="https://www.tiktok.com/@darraghlphotography1?is_from_webapp=1&sender_device=pc" target="_blank" class="social-icon">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Ionicons_logo-tiktok.svg/960px-Ionicons_logo-tiktok.svg.png?20230423144016" 
+           alt="TikTok" class="social-logo">
+    </a>
+  
+    <!-- Snapchat -->
+    <a href="https://www.snapchat.com/add/Darraghlynch6_8" target="_blank" class="social-icon">
+      <img src="https://upload.wikimedia.org/wikipedia/en/thumb/c/c4/Snapchat_logo.svg/1024px-Snapchat_logo.svg.png" 
+           alt="Snapchat" class="social-logo">
+    </a>
+  </div>
+  </html>
